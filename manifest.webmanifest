@@ -1,0 +1,24 @@
+{
+  "name": "CASA D’ORO – The House of Gold",
+  "short_name": "Casa d’Oro",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#10100e",
+  "description": "Discover elegant jewellery collections at Casa d’Oro.",
+  "icons": [
+    {
+      "src": "casa-doro-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "casa-doro-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
